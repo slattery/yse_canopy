@@ -3,5 +3,5 @@ status: true
 dependencies: {  }
 id: canopy
 label: Canopy
-description: 'Dymanic menu for YSE Canopy'
+description: 'Dynamic menu for YSE Canopy'
 locked: false
