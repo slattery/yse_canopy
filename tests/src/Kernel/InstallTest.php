@@ -33,11 +33,11 @@ class InstallTest extends KernelTestBase {
     $this->container->get('module_installer')->install(['yse_canopy']);
     $this->assertTrue(\Drupal::moduleHandler()->moduleExists('yse_canopy'));
     $this->assertSame('Canopy', Menu::load('canopy')?->label());
-    $this->assertSame(7, \Drupal::service('plugin.manager.menu.link')->countMenuLinks('canopy'));
+    $this->assertSame(7, (int) \Drupal::service('plugin.manager.menu.link')->countMenuLinks('canopy'));
 
     \Drupal::service('module_installer')->uninstall(['yse_canopy']);
     $this->assertFalse(\Drupal::moduleHandler()->moduleExists('yse_canopy'));
-    $this->assertSame(0, \Drupal::service('plugin.manager.menu.link')->countMenuLinks('canopy'));
+    $this->assertSame(0, (int) \Drupal::service('plugin.manager.menu.link')->countMenuLinks('canopy'));
 
     // The menu stays, and has to be deleted before installing again.
     $this->assertNotNull(Menu::load('canopy'));
