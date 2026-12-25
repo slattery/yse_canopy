@@ -1,0 +1,28 @@
+---
+label: 'Showing the Canopy menu'
+top_level: true
+related:
+  - block.place
+---
+{% set layout_link_text %}{% trans %}Block layout{% endtrans %}{% endset %}
+{% set layout_link = render_var(help_route_link(layout_link_text, 'block.admin_display')) %}
+<h2>{% trans %}Goal{% endtrans %}</h2>
+<p>{% trans %}Show the Canopy magazine menu on the pages of an issue.{% endtrans %}</p>
+<h2>{% trans %}How the links work{% endtrans %}</h2>
+<p>{% trans %}The links take the year from the address of the page being read. On <em>/canopy/2024/bookshelf</em>, for example, <em>Class Notes</em> goes to <em>/canopy/2024/class-notes</em>. <em>Past Issues</em> always goes to <em>/canopy/issues</em>.{% endtrans %}</p>
+<h2>{% trans %}What each issue needs{% endtrans %}</h2>
+<p>{% trans %}Published content with these URL aliases, here for 2024:{% endtrans %}</p>
+<ul>
+  <li>{% trans %}<em>/canopy/2024</em>, with the anchors <em>news-briefs</em> and <em>stories</em>{% endtrans %}</li>
+  <li><em>/canopy/2024/bookshelf</em></li>
+  <li><em>/canopy/2024/class-notes</em></li>
+  <li><em>/canopy/2024/memoriam</em></li>
+</ul>
+<h2>{% trans %}Steps{% endtrans %}</h2>
+<ol>
+  <li>{% trans %}In the <em>Manage</em> administrative menu, navigate to <em>Structure</em> &gt; <em>{{ layout_link }}</em>.{% endtrans %}</li>
+  <li>{% trans %}Click <em>Place block</em> in the region you want, and choose <em>Canopy</em>.{% endtrans %}</li>
+  <li>{% trans %}Under <em>Menu levels</em>, check <em>Expand all menu links</em>. Otherwise only the first link shows.{% endtrans %}</li>
+  <li>{% trans %}Under <em>Pages</em>, enter <em>/canopy/20*</em> so that the menu only shows where the address has a year. Elsewhere its links are wrong.{% endtrans %}</li>
+  <li>{% trans %}Click <em>Save block</em>.{% endtrans %}</li>
+</ol>

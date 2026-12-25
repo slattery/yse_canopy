@@ -1,8 +1,8 @@
-name: YSE Canopy
+name: 'YSE Canopy'
 type: module
-description: Canopy Magazine Support
+description: 'Adds a menu for Canopy magazine that follows the issue being read.'
+package: 'YSE WebOps'
+version: v3.0.0
+core_version_requirement: ^11.5
 dependencies:
   - yse_menu_plugins:yse_menu_plugins
-core_version_requirement: '^9 || ^10'
-package: YSE WebOps
-

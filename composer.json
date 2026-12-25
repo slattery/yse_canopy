@@ -1,6 +1,11 @@
 {
   "name": "slattery/yse_canopy",
-  "description": "Canopy Magazine Support",
+  "description": "Adds a menu for Canopy magazine that follows the issue being read.",
   "type": "drupal-custom-module",
-  "license": "GPL-2.0-or-later"
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=8.3",
+    "drupal/core": "^11.5",
+    "slattery/yse_menu_plugins": "^3.0"
+  }
 }
